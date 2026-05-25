@@ -1,0 +1,6 @@
+.sagemaker/
+__pycache__/
+*.pyc
+*.csv
+*.zip
+.ipynb_checkpoints/
